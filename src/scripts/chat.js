@@ -613,6 +613,9 @@ class ChatUI {
             } else if (this.isTypeScriptPlaywright(lang, eng)) {
                 promptKeys.push('CUCUMBER_ONLY');
                 promptKeys.push('PLAYWRIGHT_TYPESCRIPT_PAGE_ONLY');
+            } else if (this.isPythonSelenium(lang, eng)) {
+                promptKeys.push('CUCUMBER_ONLY');
+                promptKeys.push('SELENIUM_PYTHON_PAGE_ONLY');
             } else {
                 promptKeys.push('CUCUMBER_ONLY');
                 this.addUnsupportedLanguageMessage(lang, eng);
